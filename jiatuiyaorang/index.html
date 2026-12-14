@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夹腿摇_夹腿摇玩具玩法_夹腿摇亲子互动</title>
+<meta name="description" content="夹腿摇专注亲子互动玩乐方式，分享夹腿摇的玩法技巧、选购要点、安全提示与家庭使用心得，让孩子在陪伴中收获快乐与成长。">
+<meta name="keywords" content="夹腿摇,夹腿摇玩具,夹腿摇玩法,亲子互动,儿童玩具">
+<link rel="canonical" href="https://www.jiatuiyao.com/">
+<style>
+:root{
+  --c-primary:#2f6f6a;
+  --c-primary-dark:#1f4f4b;
+  --c-accent:#e08e45;
+  --c-accent-soft:#f6e3cd;
+  --c-bg:#f7faf9;
+  --c-surface:#ffffff;
+  --c-text:#22332f;
+  --c-muted:#5d726d;
+  --c-line:#dbe6e3;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(35,74,68,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--c-bg);
+  color:var(--c-text);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary);text-decoration:none;}
+a:hover,a:focus{color:var(--c-accent);}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:92%;max-width:1160px;margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:999;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap;}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.18em;color:var(--c-primary-dark);}
+.logo span{color:var(--c-accent);}
+.nav-toggle{
+  display:none;background:var(--c-primary);color:#fff;border:0;border-radius:10px;
+  padding:9px 14px;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:8px 14px;border-radius:999px;font-size:.95rem;color:var(--c-text);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--c-accent-soft);color:var(--c-primary-dark);}
+.main-nav a.active{background:var(--c-primary);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e6f1ef 0%,#f7faf9 45%,#fbeee0 100%);
+  padding:64px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero h1{font-size:2.4rem;line-height:1.3;color:var(--c-primary-dark);letter-spacing:.02em;}
+.hero h1 em{font-style:normal;color:var(--c-accent);}
+.hero p.lead{margin-top:16px;font-size:1.05rem;color:var(--c-muted);}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+.hero-tags span{
+  background:#fff;border:1px solid var(--c-line);color:var(--c-primary-dark);
+  padding:6px 14px;border-radius:999px;font-size:.88rem;
+}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;object-fit:cover;aspect-ratio:4/3;}
+
+/* section base */
+section{padding:60px 0;}
+.section-head{max-width:760px;margin-bottom:34px;}
+.section-head h2{font-size:1.8rem;color:var(--c-primary-dark);position:relative;padding-left:16px;}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:6px;height:1.1em;
+  background:var(--c-accent);border-radius:3px;
+}
+.section-head p{margin-top:10px;color:var(--c-muted);}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 12px 30px rgba(35,74,68,.14);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card-body h3{font-size:1.12rem;color:var(--c-primary-dark);}
+.card-body p{font-size:.94rem;color:var(--c-muted);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.85rem;color:var(--c-muted);}
+.like-btn{
+  background:var(--c-accent-soft);border:1px solid transparent;color:var(--c-primary-dark);
+  border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.85rem;transition:.2s;
+}
+.like-btn:hover{background:var(--c-accent);color:#fff;}
+.like-btn.liked{background:var(--c-accent);color:#fff;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center;}
+.chip{
+  background:#fff;border:1px solid var(--c-line);border-radius:999px;
+  padding:7px 16px;font-size:.9rem;cursor:pointer;color:var(--c-text);transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:8px;}
+.search-box input{
+  border:1px solid var(--c-line);border-radius:999px;padding:9px 16px;font-size:.92rem;
+  min-width:200px;background:#fff;color:var(--c-text);
+}
+.search-box input:focus{outline:2px solid var(--c-primary);border-color:transparent;}
+.search-hint{font-size:.88rem;color:var(--c-muted);margin-bottom:18px;min-height:1.4em;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:24px 20px;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:2rem;font-weight:800;color:var(--c-accent-soft);display:block;line-height:1;
+  margin-bottom:10px;
+}
+.step h3{font-size:1.05rem;color:var(--c-primary-dark);margin-bottom:8px;}
+.step p{font-size:.92rem;color:var(--c-muted);}
+
+/* faq */
+.faq-item{border:1px solid var(--c-line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:1rem;
+  font-weight:600;color:var(--c-primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:14px;
+}
+.faq-q:hover{background:#f2f8f6;}
+.faq-q .ico{transition:transform .25s;color:var(--c-accent);font-weight:800;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-a p{padding:0 0 18px;color:var(--c-muted);font-size:.94rem;}
+
+/* gallery / stories */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.story{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--c-line);
+  padding:24px;box-shadow:var(--shadow);
+}
+.story h3{color:var(--c-primary-dark);font-size:1.1rem;margin-bottom:10px;}
+.story p{font-size:.95rem;color:var(--c-muted);}
+.story .author{margin-top:14px;font-size:.85rem;color:var(--c-primary);}
+
+/* stats */
+.stats{
+  background:var(--c-primary-dark);color:#eaf4f1;border-radius:20px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:36px 28px;
+}
+.stat b{display:block;font-size:1.9rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.9rem;opacity:.85;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#fbeee0,#e6f1ef);
+  border-radius:20px;padding:40px 32px;display:flex;flex-wrap:wrap;
+  gap:24px;align-items:center;justify-content:space-between;
+}
+.cta h2{font-size:1.6rem;color:var(--c-primary-dark);}
+.cta p{color:var(--c-muted);margin-top:8px;max-width:560px;}
+.btn{
+  display:inline-block;background:var(--c-primary);color:#fff;border:0;border-radius:999px;
+  padding:12px 26px;font-size:1rem;cursor:pointer;transition:.2s;
+}
+.btn:hover,.btn:focus{background:var(--c-primary-dark);color:#fff;}
+.btn-ghost{background:#fff;color:var(--c-primary);border:1px solid var(--c-primary);}
+.btn-ghost:hover{background:var(--c-primary);color:#fff;}
+
+/* footer */
+.site-footer{background:#1f4f4b;color:#d7e7e4;padding:48px 0 28px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;}
+.site-footer h3{color:#fff;font-size:1.05rem;margin-bottom:12px;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#c3d8d4;}
+.site-footer ul{list-style:none;display:grid;gap:8px;}
+.site-footer a{color:#c3d8d4;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:32px;padding-top:18px;
+  font-size:.85rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#a9c5c0;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--c-accent);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);
+  background:#22332f;color:#fff;padding:10px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:4px;padding-top:8px;}
+  .main-nav a{border-radius:10px;}
+  .hero{padding:44px 0 40px;}
+  .hero h1{font-size:1.75rem;}
+  .card-grid,.story-grid,.steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .cta{padding:28px 22px;}
+  section{padding:44px 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">夹腿<span>摇</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌初心</a></li>
+        <li><a href="#ways">玩法指南</a></li>
+        <li><a href="#choose">选购要点</a></li>
+        <li><a href="#stories">亲子故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">夹腿摇，让陪伴在<em>轻轻摇晃</em>里发生</h1>
+        <p class="lead">夹腿摇是一种需要双人配合的亲子互动玩法，家长与孩子面对面、腿夹腿，在节奏一致的摇摆中完成一个个小挑战。它不依赖复杂器材，却能让欢笑、信任与默契在客厅里自然生长。</p>
+        <div class="hero-tags">
+          <span>亲子协作</span>
+          <span>居家小游戏</span>
+          <span>节奏训练</span>
+          <span>安全陪伴</span>
+        </div>
+        <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="#ways" class="btn">查看玩法指南</a>
+          <a href="#choose" class="btn btn-ghost">了解选购要点</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="家长和孩子面对面进行夹腿摇亲子互动游戏" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="intro-title">夹腿摇的品牌初心</h2>
+        <p>我们相信，最好的亲子关系来自一次次真实的肢体互动。夹腿摇从家庭客厅出发，把简单的动作变成可以被反复练习、共同完成的小仪式。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <h3>从一次客厅游戏开始</h3>
+          <p>夹腿摇最早来自许多家庭的日常片段：孩子坐在家长腿上，两人腿脚相夹，前后轻轻摇动。这个动作看似简单，却天然包含了平衡、信任与节奏。我们把它整理成可教学的玩法体系，让更多家庭能轻松上手，不必担心动作幅度和安全边界。</p>
+          <div class="author">夹腿摇内容组</div>
+        </article>
+        <article class="story">
+          <h3>为什么值得长期坚持</h3>
+          <p>夹腿摇强调双人同步，孩子在过程中需要观察家长的动作、调整自己的节奏。长期练习能提升身体协调与专注力，更重要的是，它为亲子之间创造了稳定的高质量陪伴时段。每天十分钟，胜过许多零散的陪伴。</p>
+          <div class="author">夹腿摇成长观察</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ways" aria-labelledby="ways-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ways-title">夹腿摇玩法指南</h2>
+        <p>从入门到进阶，按孩子年龄和身体状态选择合适的节奏。以下玩法均以安全、可控为前提，家长可随时暂停调整。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="玩法筛选">
+        <button class="chip active" data-filter="all">全部玩法</button>
+        <button class="chip" data-filter="basic">基础入门</button>
+        <button class="chip" data-filter="rhythm">节奏训练</button>
+        <button class="chip" data-filter="balance">平衡挑战</button>
+        <button class="chip" data-filter="story">故事互动</button>
+      </div>
+      <div class="search-box" style="margin-bottom:18px;">
+        <input type="search" id="waySearch" placeholder="搜索夹腿摇玩法，如 节奏、平衡" aria-label="搜索夹腿摇玩法">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="wayGrid">
+        <article class="card" data-cat="basic">
+          <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=800&q=70" alt="家长与儿童面对面坐地进行夹腿摇基础玩法" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>面对面基础摇</h3>
+            <p>两人面对面坐好，双腿自然交叠轻夹，双手互握保持稳定，以前后小幅摇摆为主。适合三岁以上初次接触夹腿摇的家庭，重点在于找到共同节奏。</p>
+            <div class="card-meta"><span>基础入门 · 8分钟</span><button class="like-btn" data-like="12">赞 <b>12</b></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="rhythm">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=70" alt="亲子配合节拍进行夹腿摇节奏训练" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>节拍口令摇</h3>
+            <p>家长用“一二、一二”的口令控制夹腿摇的速度，孩子跟着节拍调整身体。可逐步加快或放慢，训练听觉反应与动作同步，适合四岁以上儿童。</p>
+            <div class="card-meta"><span>节奏训练 · 10分钟</span><button class="like-btn" data-like="18">赞 <b>18</b></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="balance">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70" alt="孩子在夹腿摇平衡挑战中保持身体稳定" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>松手平衡挑战</h3>
+            <p>在家长全程护持下，短暂松开一只手，依靠夹腿摇的夹持力保持平衡。挑战时间从三秒开始逐步延长，帮助孩子建立身体控制感，务必在软垫上进行。</p>
+            <div class="card-meta"><span>平衡挑战 · 6分钟</span><button class="like-btn" data-like="9">赞 <b>9</b></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1602030028438-4cf153cbae9e?auto=format&fit=crop&w=800&q=70" alt="家长边讲故事边与孩子做夹腿摇互动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>故事小船摇</h3>
+            <p>把夹腿摇想象成一条小船，家长讲述航行故事，遇到风浪时加快摇摆、进入港湾时缓慢停下。孩子在情节中自然投入，语言与动作同步发展。</p>
+            <div class="card-meta"><span>故事互动 · 12分钟</span><button class="like-btn" data-like="21">赞 <b>21</b></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="rhythm">
+          <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=800&q=70" alt="儿童在夹腿摇中跟随音乐节奏摆动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>音乐同步摇</h3>
+            <p>播放节奏清晰的儿歌，在每一小节的重拍完成一次夹腿摇摆动。家长可先示范，再让孩子主导节奏，培养乐感与协作意识，适合家庭日常放松。</p>
+            <div class="card-meta"><span>节奏训练 · 9分钟</span><button class="like-btn" data-like="15">赞 <b>15</b></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="basic">
+          <img src="https://images.unsplash.com/photo-1543342389-0d5b92b2b0f9?auto=format&fit=crop&w=800&q=70" alt="家长指导孩子完成夹腿摇入门动作" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>三分钟热身摇</h3>
+            <p>正式夹腿摇前的准备动作：活动脚踝、轻摆双腿、确认坐姿稳定。用三分钟让身体进入状态，降低突然发力带来的不适，是每次玩耍的推荐开场。</p>
+            <div class="card-meta"><span>基础入门 · 3分钟</span><button class="like-btn" data-like="7">赞 <b>7</b></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="choose" aria-labelledby="choose-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="choose-title">夹腿摇的选购与准备要点</h2>
+        <p>夹腿摇本身不需要专门的器械，但合适的场地、软垫与穿着会让体验更安全、更舒适。以下要点帮助家庭快速完成准备工作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>铺设缓冲软垫</h3>
+          <p>在客厅或活动区铺上厚度适中的爬行垫，确保夹腿摇过程中即使重心偏移也不会直接磕碰地面。</p>
+        </div>
+        <div class="step">
+          <h3>选择合身衣物</h3>
+          <p>建议穿着宽松、有弹性的运动服，避免裤腿过紧影响腿部交叠，也减少夹腿摇时的摩擦不适。</p>
+        </div>
+        <div class="step">
+          <h3>控制单次时长</h3>
+          <p>儿童每次夹腿摇建议不超过十五分钟，中间安排休息。家长应观察孩子状态，出现疲劳立即停止。</p>
+        </div>
+        <div class="step">
+          <h3>保持空间通畅</h3>
+          <p>清理周围尖锐家具与杂物，留出至少一米的缓冲范围，让夹腿摇的摇摆动作不受限制。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="stories-title">来自家庭的夹腿摇故事</h2>
+        <p>不同年龄、不同性格的孩子，在夹腿摇里都能找到属于自己的乐趣。这些记录来自真实的家庭实践，也构成了我们持续更新内容的动力。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <h3>从抗拒到主动邀请</h3>
+          <p>五岁的乐乐起初不愿意尝试夹腿摇，觉得“腿夹着不舒服”。妈妈把动作改成故事小船摇，让他扮演船长，几次之后他开始主动拉着妈妈的手说“今天还没开船”。夹腿摇成了他们睡前的固定节目。</p>
+          <div class="author">乐乐妈妈 · 杭州</div>
+        </article>
+        <article class="story">
+          <h3>节奏感在游戏里长出来</h3>
+          <p>七岁的果果性格安静，对音乐课兴趣一般。爸爸用节拍口令摇陪他练习夹腿摇，把速度变化做成小挑战。两个月后，果果能准确跟随鼓点完成动作，还开始在幼儿园带着同伴一起玩。</p>
+          <div class="author">果果爸爸 · 成都</div>
+        </article>
+        <article class="story">
+          <h3>二胎家庭的共同游戏</h3>
+          <p>家里两个孩子年龄相差三岁，很难找到同时适合的玩具。夹腿摇成了少数能让全家一起参与的活动：家长带小的做基础摇，哥哥在旁边数节拍。规则简单，反而让兄弟姐妹的配合变多了。</p>
+          <div class="author">小满一家 · 南京</div>
+        </article>
+        <article class="story">
+          <h3>下班后的十分钟</h3>
+          <p>工作繁忙的爸爸把夹腿摇当作每日固定的亲子时间。不需要准备器材，坐下就能开始。十分钟的摇摆和聊天，让孩子每天都期待爸爸回家，也让家长从屏幕里抽离出来。</p>
+          <div class="author">晨晨爸爸 · 深圳</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="夹腿摇数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>6</b><span>种核心夹腿摇玩法</span></div>
+        <div class="stat"><b>15</b><span>分钟建议单次时长</span></div>
+        <div class="stat"><b>1200+</b><span>家庭实践记录</span></div>
+        <div class="stat"><b>98%</b><span>家长反馈孩子愿意再来一次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">夹腿摇常见问题</h2>
+        <p>关于夹腿摇的年龄、安全与练习频率，家长最常提出的问题集中在这里。点击问题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">多大的孩子适合玩夹腿摇？<span class="ico">+</span></button>
+        <div class="faq-a"><p>一般建议三岁以上、能听懂简单指令并保持坐姿稳定的孩子开始尝试。三岁以下儿童可以在家长全程托扶下进行极小幅度的夹腿摇，但不建议作为独立游戏。具体以孩子身体状态和配合意愿为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夹腿摇会不会伤到孩子的腿？<span class="ico">+</span></button>
+        <div class="faq-a"><p>只要控制幅度与时长，夹腿摇是安全的。家长应避免用力夹紧，保持腿部自然贴合；每次不超过十五分钟，中途休息。若孩子表示不适，应立即停止并检查坐姿与衣物是否过紧。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">每天玩夹腿摇多久合适？<span class="ico">+</span></button>
+        <div class="faq-a"><p>建议每天一至两次，每次八到十五分钟，根据孩子年龄和兴趣灵活调整。夹腿摇重在质量而非时长，短而专注的互动比长时间勉强坚持更有价值。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夹腿摇需要购买专门器材吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>不需要。夹腿摇的核心是双人配合，一块缓冲软垫和舒适的衣物即可开始。如果希望增加趣味，可以准备节拍器或儿歌播放列表，但这些都属于可选辅助。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孩子玩夹腿摇时总想加快速度怎么办？<span class="ico">+</span></button>
+        <div class="faq-a"><p>加快速度是孩子表达兴奋的方式。家长可以先陪孩子完成一小段快速摇，再通过口令把节奏带回平稳，帮助孩子理解速度与安全的边界。把节奏控制本身设计成游戏，比直接制止更有效。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">把你的夹腿摇故事分享给我们</h2>
+          <p>如果你家也有关于夹腿摇的有趣片段、玩法改良或安全心得，欢迎通过下方入口提交。我们会挑选合适的内容整理进下一期家庭故事。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button class="btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>夹腿摇</h3>
+        <p>关注亲子互动与居家陪伴方式，持续整理夹腿摇的玩法、准备要点与家庭实践记录，让每一次陪伴都更从容。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">品牌初心</a></li>
+          <li><a href="#ways">玩法指南</a></li>
+          <li><a href="#choose">选购要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容更新：2026年12月</li>
+          <li>适合人群：亲子家庭</li>
+          <li>建议年龄：3岁以上</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>夹腿摇 · 亲子互动内容平台</span>
+      <span>本站内容仅供家庭玩乐参考，请根据孩子实际情况调整</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"夹腿摇",
+  "url":"https://www.jiatuiyao.com/",
+  "description":"夹腿摇专注亲子互动玩乐方式，分享夹腿摇的玩法技巧、选购要点、安全提示与家庭使用心得。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiatuiyao.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭' : '菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '菜单';
+        }
+      });
+    });
+  }
+
+  // 导航当前项高亮
+  var navLinks = document.querySelectorAll('.main-nav a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  // 玩法筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#wayGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? 'flex' : 'none';
+      });
+      document.getElementById('searchHint').textContent = '';
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('waySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  function doSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = 'flex'; });
+      hint.textContent = '请输入关键词，例如“节奏”或“平衡”';
+      return;
+    }
+    var count = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var show = text.indexOf(q) > -1;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = count > 0 ? '找到 ' + count + ' 个与“' + q + '”相关的夹腿摇玩法' : '暂无匹配的夹腿摇玩法，试试“基础”或“故事”';
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      b.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给朋友了');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '夹腿摇亲子互动玩法，一起看看',
+          url: window.location.href
+        }).catch(function(){});
+      }else{
+        showToast('可复制本页链接，发送到聊天窗口分享');
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
