@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>河南卫视在线直播_河南卫视高清直播观看_河南春晚唐宫夜宴在线看</title>
+<meta name="description" content="河南卫视在线直播观看入口，同步提供高清频道直播、节目单预告与《唐宫夜宴》《梨园春》《武林风》等王牌节目回看指南，随时随地畅享中原文化大屏。">
+<meta name="keywords" content="河南卫视在线直播,河南卫视高清直播,河南春晚,唐宫夜宴,梨园春,武林风">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1b3a6b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231b3a6b'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23f2b544' font-family='sans-serif'>豫</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "河南卫视在线直播",
+  "description": "河南卫视在线直播观看导览平台，提供频道直播入口、节目单、王牌栏目与文化节目回看指引。",
+  "slogan": "一秒进入，中原好戏即刻开演",
+  "url": "https://www.example-henan-live.cn/",
+  "logo": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=400&q=70",
+  "sameAs": [
+    "https://www.example-henan-live.cn/live",
+    "https://www.example-henan-live.cn/program"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a6b;
+  --brand-2:#2f5fa8;
+  --accent:#e8743b;
+  --gold:#f2b544;
+  --ink:#1d2430;
+  --muted:#5b6676;
+  --line:#dfe5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,58,107,.10);
+  --shadow-sm:0 4px 14px rgba(27,58,107,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,58,107,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  box-shadow:0 2px 12px rgba(0,0,0,.15);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:#fff;letter-spacing:.5px}
+.logo:hover{color:var(--gold);text-decoration:none}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--gold),var(--accent));
+  color:var(--brand);display:grid;place-items:center;font-weight:900;font-size:1.05rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;color:#e8eefb;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(242,181,68,.2);color:var(--gold);text-decoration:none}
+nav.main a.active{background:rgba(242,181,68,.24);color:var(--gold)}
+.toggle{
+  margin-left:.4rem;display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+  color:#fff;border-radius:9px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(18,38,72,.94) 0%,rgba(24,52,96,.86) 46%,rgba(232,116,59,.55) 100%),
+    url("https://images.unsplash.com/photo-1524397057410-1e775ed476f3?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);display:grid;gap:2rem}
+.hero-inner{max-width:44rem}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  background:rgba(242,181,68,.16);border:1px solid rgba(242,181,68,.5);
+  color:var(--gold);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.kicker .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{color:#dbe6f7;font-size:clamp(.98rem,1.2vw,1.1rem);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,116,59,.4)}
+.btn-primary:hover{background:#f08551;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{min-width:6rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--gold);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfdcf0}
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:48rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:800;text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d4ea}
+.card:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,95,168,.18)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde5f0}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,58,107,.9);color:var(--gold);
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+.card .meta{margin-top:auto;display:flex;gap:.6rem;align-items:center;font-size:.82rem;color:#7b8798}
+.pill{display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:#eef3fb;color:var(--brand-2);font-weight:700}
+/* live panel */
+.live-panel{display:grid;grid-template-columns:1.6fr 1fr;gap:1.2rem}
+.player{
+  position:relative;border-radius:var(--radius);overflow:hidden;background:#0c1830;
+  box-shadow:var(--shadow);aspect-ratio:16/9;
+}
+.player img{width:100%;height:100%;object-fit:cover;opacity:.78}
+.player .overlay{
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  gap:.8rem;text-align:center;padding:1rem;color:#fff;
+  background:linear-gradient(180deg,rgba(12,24,48,.15),rgba(12,24,48,.72));
+}
+.live-dot{display:inline-flex;align-items:center;gap:.45rem;background:rgba(232,116,59,.92);padding:.22rem .7rem;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.08em}
+.live-dot i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.play{
+  width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.85);
+  background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;cursor:pointer;
+  font-size:1.3rem;transition:transform .2s,background .2s;
+}
+.play:hover{transform:scale(1.08);background:rgba(242,181,68,.4)}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.player .now{position:absolute;left:1rem;bottom:1rem;right:1rem;display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;color:#fff;font-size:.84rem}
+.side-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow-sm)}
+.side-list h3{margin:0 0 .8rem;font-size:1rem;color:var(--brand)}
+.side-list ol{margin:0;padding-left:1.1rem;display:grid;gap:.65rem}
+.side-list li{color:var(--muted);font-size:.9rem}
+.side-list li b{color:var(--ink);display:block;font-size:.94rem}
+.time{color:var(--accent);font-weight:800;font-size:.82rem}
+/* schedule table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem}
+th{background:#eef3fb;color:var(--brand);font-size:.85rem;letter-spacing:.06em;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+td .pill{font-size:.72rem}
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;box-shadow:var(--shadow-sm)}
+.checklist .ic{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.checklist b{display:block;color:var(--ink)}
+.checklist span{font-size:.9rem;color:var(--muted)}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;box-shadow:var(--shadow-sm);transition:border-color .2s}
+.faq details[open]{border-color:#b9cbe7}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 1.1rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:10px}
+.faq summary::after{content:"+";font-weight:800;color:var(--accent);transition:transform .2s;font-size:1.2rem}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+.faq p{margin:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+/* interactions */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:.4rem 1rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.prog-card .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#f8fafd;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;
+  color:var(--muted);cursor:pointer;display:inline-flex;gap:.4rem;align-items:center;transition:all .18s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.act.liked{background:#fdeee6;border-color:var(--accent);color:var(--accent);font-weight:700}
+.act.saved{background:#eef4ff;border-color:var(--brand-2);color:var(--brand-2);font-weight:700}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(27,58,107,.35);transition:all .3s;z-index:120;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+#toTop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.no-result{padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 70%,#3c74c4 100%);
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.8rem,5vw,3ren);
+  padding:clamp(1.8rem,5vw,3rem);display:grid;gap:1rem;grid-template-columns:1.6fr auto;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:0 0 .4rem}
+.cta p{color:#d5e2f6;margin:0;font-size:.95rem}
+.cta .btn-primary{background:var(--gold);color:#3a2a06;box-shadow:0 8px 22px rgba(242,181,68,.35)}
+.cta .btn-primary:hover{background:#ffc85c;color:#3a2a06}
+/* footer */
+footer.site{background:#122646;color:#c3d1e6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+footer.site a{color:#c3d1e6}
+footer.site a:hover{color:var(--gold)}
+.fbottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa3c1}
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .live-panel{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#17305a;
+    padding:.6rem .8rem 1rem;box-shadow:0 16px 24px rgba(0,0,0,.25);border-top:1px solid rgba(255,255,255,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;font-size:1rem}
+  .toggle{display:inline-block}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+  .fgrid{grid-template-columns:1fr}
+  .bar{padding:.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="河南卫视在线直播 首页">
+      <span class="mark" aria-hidden="true">豫</span>
+      <span>河南卫视在线直播</span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live">直播入口</a></li>
+        <li><a href="#schedule">今日节目单</a></li>
+        <li><a href="#shows">王牌栏目</a></li>
+        <li><a href="#culture">文化看点</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="kicker"><span class="dot" aria-hidden="true"></span>24 小时不打烊的频道入口</span>
+        <h1 id="heroTitle">河南卫视在线直播，<em>一秒进入中原好戏</em></h1>
+        <p class="lead">打开即看的河南卫视频道直播导览：实时信号、节目单预告、王牌栏目回看指引一站齐备。无论是晚饭后的《梨园春》，还是周末晚高峰的《武林风》，都能在这里快速找到入口，用最舒服的大屏或手机端，把中原文化的热闹与厚重一次看完。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">▶ 立即进入直播间</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日节目单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24 h</b><span>频道信号全天候</span></div>
+          <div><b>18 档</b><span>常设栏目每周轮播</span></div>
+          <div><b>4 端</b><span>手机 / 平板 / 电视 / 网页</span></div>
+          <div><b>1 键</b><span>回看近七天节目</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="live" class="alt" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Live Now</span>
+        <h2 id="liveTitle">直播间与正在播出</h2>
+        <p>河南卫视在线直播入口聚合了频道主信号与节目轮播位，点击播放即可调起播放器。下方侧栏同步显示当前时段的节目流，方便你判断此刻打开屏幕会遇到哪台戏。</p>
+      </div>
+      <div class="live-panel">
+        <div class="player">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=1200&q=70" alt="河南卫视在线直播频道主画面，演播厅灯光与舞台布景">
+          <div class="overlay">
+            <span class="live-dot"><i aria-hidden="true"></i>LIVE 直播中</span>
+            <button class="play" id="playBtn" aria-label="播放河南卫视在线直播">▶</button>
+            <span style="font-size:.85rem;color:#e3ecfa">河南卫视 · 高清主信号</span>
+          </div>
+          <div class="now">
+            <span id="nowShow">正在播出：文化专题《中原有戏》</span>
+            <span class="live-dot" style="background:rgba(27,58,107,.85)"><i aria-hidden="true"></i>高清 720P</span>
+          </div>
+        </div>
+        <aside class="side-list" aria-label="当前节目流">
+          <h3>此刻节目流</h3>
+          <ol>
+            <li><span class="time">19:30</span><b>河南新闻联播</b>时政与民生资讯速览</li>
+            <li><span class="time">20:00</span><b>梨园春</b>戏迷擂台，名家点评</li>
+            <li><span class="time">21:10</span><b>武林风</b>中外对抗赛精选</li>
+            <li><span class="time">22:20</span><b>唐宫夜宴·特别篇</b>国风舞蹈幕后记录</li>
+            <li><span class="time">23:30</span><b>深夜剧场</b>经典剧目连播</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Schedule</span>
+        <h2 id="scheduleTitle">今日节目单：踩点看直播更从容</h2>
+        <p>河南卫视在线直播的节目编排以文化节目为骨架、以新闻与晚会为高峰。下表按晚间黄金时段整理，方便你提前设好提醒，不错过每一档想看的内容。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">河南卫视在线直播今日晚间节目单</caption>
+          <thead>
+            <tr><th scope="col">时间</th><th scope="col">节目名称</th><th scope="col">类型</th><th scope="col">看点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>18:30</td><td>中原报道</td><td><span class="pill">新闻</span></td><td>十分钟读懂省内大小事</td></tr>
+            <tr><td>19:00</td><td>河南新闻联播</td><td><span class="pill">时政</span></td><td>权威发布与民生观察</td></tr>
+            <tr><td>19:35</td><td>梨园春</td><td><span class="pill">戏曲</span></td><td>戏迷登台，名角压轴</td></tr>
+            <tr><td>20:40</td><td>武林风</td><td><span class="pill">竞技</span></td><td>擂台对抗与技术解析</td></tr>
+            <tr><td>21:50</td><td>文化观察</td><td><span class="pill">专题</span></td><td>博物馆、非遗与考古现场</td></tr>
+            <tr><td>22:30</td><td>唐宫夜宴·国风夜话</td><td><span class="pill">晚会</span></td><td>国潮舞台与古典美学</td></tr>
+            <tr><td>23:40</td><td>深夜剧场</td><td><span class="pill">影视</span></td><td>经典剧目两集连播</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows" class="alt" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Signature Shows</span>
+        <h2 id="showsTitle">王牌栏目精选：河南卫视在线直播的招牌菜</h2>
+        <p>从戏曲擂台到搏击赛场，从国风舞台到纪录片现场，河南卫视在线直播的内容气质鲜明。以下节目均可在频道直播或回看窗口中找到，点击收藏把喜欢的栏目先存起来。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="按类型筛选栏目">
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="戏曲" aria-pressed="false">戏曲</button>
+        <button class="chip" data-filter="竞技" aria-pressed="false">竞技</button>
+        <button class="chip" data-filter="国风" aria-pressed="false">国风</button>
+        <button class="chip" data-filter="纪实" aria-pressed="false">纪实</button>
+      </div>
+      <div class="grid g3" id="showGrid">
+        <article class="card prog-card" data-type="戏曲">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524397057410-1e775ed476f3?auto=format&fit=crop&w=800&q=70" alt="梨园春戏曲栏目舞台，演员身着传统戏服亮相">
+            <span class="badge">每周日 19:35</span>
+          </div>
+          <div class="body">
+            <span class="pill">戏曲</span>
+            <h3>梨园春</h3>
+            <p>戏迷擂台常青树，豫剧、曲剧、越调轮番登场，名家点评与观众投票同步进行，是河南卫视在线直播里最具烟火气的舞台。</p>
+            <div class="meta"><span>已播出 1300+ 期</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">1286</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card prog-card" data-type="竞技">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=70" alt="武林风搏击擂台现场，两名选手在聚光灯下对抗">
+            <span class="badge">每周六 20:40</span>
+          </div>
+          <div class="body">
+            <span class="pill">竞技</span>
+            <h3>武林风</h3>
+            <p>中原搏击名片，中外对抗赛与新生代选拔并行。看河南卫视在线直播的观众常说，这档节目的节奏感和赛场声场，只有频道信号才对味。</p>
+            <div class="meta"><span>国际赛事 300+ 场</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">974</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card prog-card" data-type="国风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="唐宫夜宴国风舞台，古典舞蹈演员与唐代服饰造型">
+            <span class="badge">节庆特别档</span>
+          </div>
+          <div class="body">
+            <span class="pill">国风</span>
+            <h3>唐宫夜宴</h3>
+            <p>以唐代乐舞为灵感的国潮舞台，把博物馆里的陶俑请回人间。每逢节庆，河南卫视在线直播都会安排特别加长版，适合全家一起看。</p>
+            <div class="meta"><span>全网播放破 30 亿次</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">2315</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card prog-card" data-type="纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=800&q=70" alt="文化观察纪录片镜头，博物馆展厅与文物陈列">
+            <span class="badge">每周四 21:50</span>
+          </div>
+          <div class="body">
+            <span class="pill">纪实</span>
+            <h3>文化观察</h3>
+            <p>走进考古现场、非遗工坊与古籍修复室，用镜头记录中原文化的日常。节目适合边看边做笔记，是河南卫视在线直播里最耐看的一档。</p>
+            <div class="meta"><span>已探访 120 处文化地标</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">642</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card prog-card" data-type="戏曲">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="戏曲名家名段演唱会，舞台红色幕布与乐队伴奏">
+            <span class="badge">月末专场</span>
+          </div>
+          <div class="body">
+            <span class="pill">戏曲</span>
+            <h3>名家名段演唱会</h3>
+            <p>把豫剧经典唱段重新编配，老艺术家与青年演员同台。想跟着哼两句的观众，打开河南卫视在线直播就能同步字幕与唱词。</p>
+            <div class="meta"><span>常驻名家 40 余位</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">518</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card prog-card" data-type="国风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70" alt="国风晚会舞台灯光，身着汉服的表演者列队">
+            <span class="badge">节庆档</span>
+          </div>
+          <div class="body">
+            <span class="pill">国风</span>
+            <h3>中国节日系列</h3>
+            <p>从元宵到中秋，以节气与节日为线索串起舞蹈、器乐与实景拍摄。河南卫视在线直播的节庆夜晚，往往从这一档开始热闹。</p>
+            <div class="meta"><span>累计 12 台主题晚会</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="cnt">1673</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="no-result" hidden>该类型暂无栏目，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Culture</span>
+        <h2 id="cultureTitle">为什么河南卫视在线直播值得一看再看</h2>
+        <p>河南卫视在线直播的辨识度，来自它对中原文化的长期投入：把传统做成当代语言，把地方戏做成全国话题。下面从三个角度拆解这份内容底气。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一、把博物馆搬上舞台</h3>
+          <p>从唐宫夜宴到洛神水赋，河南卫视在线直播多次把文物、壁画与古籍中的形象转译为舞蹈与影像。节目并不满足于复原，而是用镜头语言重新讲述，让观众在直播间里完成一次轻量的文化旅行。对家长而言，这也是带孩子认识传统文化的友好入口。</p>
+          <h3>二、让地方戏拥有年轻观众</h3>
+          <p>梨园春长期坚持戏迷擂台机制，把决定权交给观众。河南卫视在线直播的弹幕与评论区，常常出现年轻观众为一段唱腔考据出处。戏曲不再只是长辈的晚间陪伴，而成为可以被讨论、被二次创作的内容。</p>
+          <h3>三、把竞技与地域气质结合</h3>
+          <p>武林风的擂台语言硬朗直接，背后是中原尚武传统的当代表达。赛事之外，节目还记录运动员的日常训练与赛后生活，让河南卫视在线直播的体育内容多了一层人物厚度。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="中原文化主题夜景，古城建筑与灯光倒影呼应河南卫视在线直播的文化气质">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Viewing Guide</span>
+        <h2 id="guideTitle">观看指南：四步找到稳定的河南卫视在线直播</h2>
+        <p>不同设备的观看习惯不同，这里整理了一份轻量指南，帮助你在手机、平板、电脑与电视之间顺畅切换，减少卡顿与找不到入口的困扰。</p>
+      </div>
+      <div class="grid g2">
+        <ul class="checklist">
+          <li><span class="ic">1</span><div><b>优选网络环境</b><span>观看河南卫视在线直播建议使用 5Mbps 以上宽带或稳定 Wi-Fi，直播高峰期可切换到 5G 网络。</span></div></li>
+          <li><span class="ic">2</span><div><b>选择合适清晰度</b><span>手机端可选 540P 节省流量，大屏端建议 720P 及以上，画质与流畅度按网络自适应。</span></div></li>
+          <li><span class="ic">3</span><div><b>提前设置节目提醒</b><span>在节目单中找到目标栏目，记下开播时间，提前五分钟进入直播间，避免错过开场。</span></div></li>
+          <li><span class="ic">4</span><div><b>善用回看与收藏</b><span>错过的内容可通过回看窗口补看，喜欢的栏目点一下收藏，下次进入更快找到。</span></div></li>
+        </ul>
+        <ul class="checklist">
+          <li><span class="ic">A</span><div><b>电视端投屏观看</b><span>手机打开直播页后使用系统投屏功能，把河南卫视在线直播画面推到客厅大屏，音画同步更沉浸。</span></div></li>
+          <li><span class="ic">B</span><div><b>网页端全屏模式</b><span>电脑浏览器按 F11 进入全屏，配合耳机观看戏曲与纪录片，细节声场更清楚。</span></div></li>
+          <li><span class="ic">C</span><div><b>节庆档提前守候</b><span>春节、元宵、中秋等节点节目密度高，河南卫视在线直播的入口访问量也会上升，建议提前进入。</span></div></li>
+          <li><span class="ic">D</span><div><b>关注节目单更新</b><span>遇到特别编排或临时调整，以频道实际播出为准，节目单仅作观看参考。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于河南卫视在线直播，观众问得最多的几个问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>河南卫视在线直播需要登录或付费吗？</summary>
+          <p>频道直播入口以公开观看为主，通常无需额外付费。部分回看内容或特别节目可能要求登录账号，具体以播放页提示为准。</p>
+        </details>
+        <details>
+          <summary>直播画面卡顿怎么办？</summary>
+          <p>先检查网络带宽，尝试降低清晰度或刷新页面；若使用无线网络，可靠近路由器或切换至有线连接。高峰时段访问集中，稍等片刻重新进入往往能恢复。</p>
+        </details>
+        <details>
+          <summary>错过直播还能看回放吗？</summary>
+          <p>大部分栏目提供近七天的回看窗口，热门晚会与专题节目回看时间更长。你可以在节目单对应条目下寻找回看入口。</p>
+        </details>
+        <details>
+          <summary>节目单时间与实际播出不一致？</summary>
+          <p>遇到重大活动、特别报道或赛事直播，频道会临时调整编排。河南卫视在线直播页面的节目单为参考信息，请以频道实际播出为准。</p>
+        </details>
+        <details>
+          <summary>可以在手机上投屏到电视吗？</summary>
+          <p>可以。打开手机端直播页后使用系统自带的投屏或屏幕镜像功能，选择同一网络下的电视设备即可，建议保持手机与电视处于同一 Wi-Fi。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把河南卫视在线直播放进收藏夹</h2>
+          <p>今晚的梨园春、周末的武林风、节庆夜的国风舞台，都从这里开始。收藏本页，下次打开更快一步。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#live">进入直播间</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>河南卫视在线直播</h3>
+        <p style="font-size:.9rem;color:#a9bcd8;margin:0">频道直播导览与节目信息服务，帮助观众快速找到河南卫视在线直播入口、节目单与栏目回看指引。内容以观看参考为主，具体播出以频道为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">直播入口</a></li>
+          <li><a href="#schedule">今日节目单</a></li>
+          <li><a href="#shows">王牌栏目</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目索引</h3>
+        <ul>
+          <li><a href="#shows">梨园春</a></li>
+          <li><a href="#shows">武林风</a></li>
+          <li><a href="#shows">唐宫夜宴</a></li>
+          <li><a href="#shows">文化观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看帮助</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#culture">文化看点</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 河南卫视在线直播观看导览 · 页面信息更新于 2026 年 12 月 3 日</span>
+      <span>豫ICP备 0000000 号 · 本站为观看信息导览页</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 播放按钮 */
+  var playBtn = document.getElementById('playBtn');
+  if(playBtn){
+    playBtn.addEventListener('click', function(){
+      showToast('正在为您连接河南卫视在线直播高清信号…');
+      playBtn.textContent = '❚❚';
+      playBtn.setAttribute('aria-label','河南卫视在线直播已开始播放');
+    });
+  }
+
+  /* 点赞 / 收藏 / 复制 */
+  var showGrid = document.getElementById('showGrid');
+  if(showGrid){
+    showGrid.addEventListener('click', function(e){
+      var btn = e.target.closest('.act');
+      if(!btn) return;
+
+      if(btn.classList.contains('like')){
+        var liked = btn.classList.toggle('liked');
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var cnt = btn.querySelector('.cnt');
+        var n = parseInt(cnt.textContent, 10) || 0;
+        cnt.textContent = liked ? n + 1 : Math.max(0, n - 1);
+        showToast(liked ? '已为这档栏目点赞' : '已取消点赞');
+      }
+
+      if(btn.classList.contains('save')){
+        var saved = btn.classList.toggle('saved');
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，下次更快找到' : '已取消收藏');
+      }
+
+      if(btn.classList.contains('copy')){
+        var url = location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('链接已复制，可分享给家人朋友');
+          }, function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); showToast('链接已复制，可分享给家人朋友'); }
+          catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+          document.body.removeChild(ta);
+        }
+      }
+    });
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('.prog-card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-type') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      if(noResult) noResult.hidden = visible > 0;
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '河南卫视在线直播观看入口与今日节目单',
+        url: location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){ showToast('分享已取消'); });
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('分享链接已复制到剪贴板');
+        }, function(){
+          showToast('请复制地址栏链接进行分享');
+        });
+      } else {
+        showToast('请复制地址栏链接进行分享');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航高亮 */
+  var sections = ['live','schedule','shows','culture','guide','faq'];
+  var navLinks = document.querySelectorAll('nav.main a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
